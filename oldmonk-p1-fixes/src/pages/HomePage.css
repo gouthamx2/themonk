@@ -1,0 +1,23 @@
+.home {
+  margin: auto;
+  padding: 32px 20px;
+}
+
+.home nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+.home nav h2 {
+  width: 100%;
+}
+
+.home a {
+  padding: 12px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-h);
+}
